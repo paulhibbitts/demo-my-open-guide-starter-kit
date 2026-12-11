@@ -31,7 +31,7 @@ To link a term in a page to its glossary entry, use the id above the entry in `d
 
 Replace the sample text on each page – the learning objectives, "Write this page here…", the first page's sample footnote and reference, and the About page (with Attributions, for anything you adapted).
 
-On the cover in `docs/home.md`, change `Your Name` and the edition to your own, and give each section card its own image in place of the grey placeholder.
+On the cover in `docs/home.md`, change `Your Name` and the edition to your own.
 
 The cover (`docs/images/cover.jpg`) is a placeholder to replace with your own, keeping the same name. For a portrait cover, such as a book cover, change `<div class="guide-cover">` in `docs/home.md` to `<div class="guide-cover guide-cover-portrait">`, so it shows whole.
 
