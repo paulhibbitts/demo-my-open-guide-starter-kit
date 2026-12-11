@@ -90,3 +90,9 @@ body .markdown-section {
     --blockquote-border-color: #0B1660;
 }
 */
+
+/* Added by Docsify Site Starter */
+:root {
+  --link-color: #7d55d3;
+  --theme-color: #7d55d3;
+}
