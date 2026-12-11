@@ -18,9 +18,11 @@ Your Name
 
 Introduce your guide here – who it's for and what your readers will get from it.
 
-<div class="card-list-rows">
+<div class="card-list-rows card-images-side">
 
 <div class="card">
+
+![](images/section.jpg ":no-zoom")
 
 Section 1
 
@@ -32,6 +34,8 @@ Describe this section (Getting Started).
 
 <div class="card">
 
+![](images/section.jpg ":no-zoom")
+
 Section 2
 
 ## [Core Ideas](core-ideas/README.md) <!-- {docsify-ignore} -->
@@ -42,6 +46,8 @@ Describe this section (Core Ideas).
 
 <div class="card">
 
+![](images/section.jpg ":no-zoom")
+
 Section 3
 
 ## [Putting It into Practice](putting-it-into-practice/README.md) <!-- {docsify-ignore} -->
@@ -51,6 +57,8 @@ Describe this section (Putting It into Practice).
 </div>
 
 <div class="card">
+
+![](images/section.jpg ":no-zoom")
 
 Section 4
 
