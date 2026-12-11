@@ -14,8 +14,3 @@ A few things a page can have – keep what's useful and delete the rest.
 | Another term | What it means | An example |
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/lJIrF4YjHfQ" title="A video"></iframe>
-
-```mermaid
-flowchart LR
-  Read --> Discuss --> Apply
-```
