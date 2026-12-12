@@ -55,10 +55,10 @@
 
     // Customize the text for your Edit this Page link between the two quotes below
     // Put the link text in [ ] and use \n to start a new line, such as ---\n for a horizontal rule or <br />\n for extra space
-    var editThisPageLinkText = 'This page as Markdown (.md)';
+    var editThisPageLinkText = 'Edit this Page';
 
     // What the Edit this Page link opens: 'edit' (the page's file, ready to edit) or 'markdown' (its plain text)
-    var editThisPageLinkTo = 'markdown';
+    var editThisPageLinkTo = 'edit';
 
     // Set standalone to true to permanently hide the Sidebar and Navbar
     var standalone = false;
@@ -333,7 +333,7 @@
             }
             var editHtml = lines.map(function (line) {
               return line.replace(/\[([^\]]+)\](?!\()/, function (match, linkText) {
-                return '[:page_facing_up:' + linkText + '](' + url + ' ":class=edit-link")';
+                return '[:memo:' + linkText + '](' + url + ' ":class=edit-link")';
               });
             }).join('\n\n') + '\n'
 
